@@ -43,4 +43,4 @@ Which requires you to implement
 
 If you only want to make a custom SD-card picker, you can instead extend `FilePickerFragment`, and only override the relevant method you want to change. Here are some examples:
 
-*Coming soon*
+- [Filter on file-extension](https://github.com/spacecowboy/NoNonsense-FilePicker/wiki/Example:-Filter-on-file-extensions)
