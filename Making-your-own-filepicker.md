@@ -7,7 +7,7 @@ And implement **getFragment**. It should return an instance of
 activity is just the same boilerplate with as single line changed 
 (see the sample app's Dropbox example for an activity which actually has to do some extra work):
 
-```
+```java
 // Making a custom SD-card picker
 public class MyPickerActivity extends AbstractFilePickerActivity<File> {
 
