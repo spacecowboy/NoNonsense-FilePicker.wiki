@@ -1,3 +1,5 @@
+# Customizing the filepicker
+
 The minimum requirements are as follows:
 
 ### Extend AbstractFilePickerActivity
