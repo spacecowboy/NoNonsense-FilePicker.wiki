@@ -25,6 +25,7 @@ First, a convenience method to get the extension of files:
 The decision to display files or not is done with the `isItemVisible` method. Just add a check for the file-extension:
 
 ```java
+    @Override
     protected boolean isItemVisible(final File file) {
         // Default behavior
         // return isDir(file) || (mode == MODE_FILE || mode == MODE_FILE_AND_DIR);
