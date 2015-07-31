@@ -1,6 +1,6 @@
 Say you want to browse some files which have really long names. By default, filenames will be cut if they exceed one line in width like `ThisIsAReallyLongFi...`. What if we really wanted it show like in this image?
 
-![Example of a long filename]()
+![Example of a long filename](https://cloud.githubusercontent.com/assets/223655/9005608/d1373ae2-377f-11e5-8311-d2da8affa7bf.png)
 
 The behavior of the text is defined in the listitem layouts: 
 [nnf_filepicker_listitem_checkable](https://github.com/spacecowboy/NoNonsense-FilePicker/blob/master/library/src/main/res/layout/nnf_filepicker_listitem_checkable.xml) 
