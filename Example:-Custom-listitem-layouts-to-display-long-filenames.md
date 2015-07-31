@@ -74,6 +74,7 @@ Let's create some new layouts which will support longer filenames as follows:
     android:orientation="horizontal"
     >
 
+    <!--suppress AndroidDomInspection -->
     <ImageView
         android:id="@+id/item_icon"
         android:layout_width="?android:listPreferredItemHeight"
