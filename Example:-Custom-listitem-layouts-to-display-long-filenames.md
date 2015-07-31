@@ -100,6 +100,8 @@ Let's create some new layouts which will support longer filenames as follows:
 </LinearLayout>
 ```
 
+Note that I defined the TextViews to have a maximum of 4 lines (actual number is up to you), and a minimum height of `android:listPreferredItemHeight` (this I recommend, otherwise it looks wonky and off-center).
+
 ### Code
 
 To use the new layouts, you need to override the `onCreateViewHolder` method in 
