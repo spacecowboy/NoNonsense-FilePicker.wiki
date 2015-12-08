@@ -32,7 +32,7 @@ The decision to display files or not is done with the `isItemVisible` method. Ju
         if (!isDir(file) && (mode == MODE_FILE || mode == MODE_FILE_AND_DIR)) {
             return EXTENSION.equalsIgnoreCase(getExtension(file));
         }
-        return isDir(file);
+        return super.isItemVisible(file);
     }
 ```
 
@@ -72,7 +72,7 @@ public class FilteredFilePickerFragment extends FilePickerFragment {
         if (!isDir(file) && (mode == MODE_FILE || mode == MODE_FILE_AND_DIR)) {
             return EXTENSION.equalsIgnoreCase(getExtension(file));
         }
-        return isDir(file);
+        return super.isItemVisible(file);
     }
 }
 ```
