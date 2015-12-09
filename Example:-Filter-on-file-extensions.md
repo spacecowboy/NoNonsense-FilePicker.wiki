@@ -27,12 +27,12 @@ The decision to display files or not is done with the `isItemVisible` method. Ju
 ```java
     @Override
     protected boolean isItemVisible(final File file) {
-        // Default behavior
+        // simplified behavior   (see below full code)
         // return isDir(file) || (mode == MODE_FILE || mode == MODE_FILE_AND_DIR);
         if (!isDir(file) && (mode == MODE_FILE || mode == MODE_FILE_AND_DIR)) {
             return EXTENSION.equalsIgnoreCase(getExtension(file));
         }
-        return super.isItemVisible(file);
+        return isDir(file);
     }
 ```
 
