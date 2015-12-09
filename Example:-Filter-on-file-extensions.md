@@ -69,10 +69,11 @@ public class FilteredFilePickerFragment extends FilePickerFragment {
 
     @Override
     protected boolean isItemVisible(final File file) {
-        if (!isDir(file) && (mode == MODE_FILE || mode == MODE_FILE_AND_DIR)) {
-            return EXTENSION.equalsIgnoreCase(getExtension(file));
+        boolean ret = super.isItemVisible(file);
+        if (ret && !isDir(file) && (mode == MODE_FILE || mode == MODE_FILE_AND_DIR)) {
+            ret = EXTENSION.equalsIgnoreCase(getExtension(file));
         }
-        return super.isItemVisible(file);
+        return ret;
     }
 }
 ```
