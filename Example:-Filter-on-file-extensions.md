@@ -30,7 +30,8 @@ The decision to display files or not is done with the `isItemVisible` method. Ju
         // simplified behavior   (see below full code)
         // return isDir(file) || (mode == MODE_FILE || mode == MODE_FILE_AND_DIR);
         if (!isDir(file) && (mode == MODE_FILE || mode == MODE_FILE_AND_DIR)) {
-            return EXTENSION.equalsIgnoreCase(getExtension(file));
+            String ext = getExtension(file);
+            return ext != null && EXTENSION.equalsIgnoreCase(ext);
         }
         return isDir(file);
     }
@@ -71,7 +72,8 @@ public class FilteredFilePickerFragment extends FilePickerFragment {
     protected boolean isItemVisible(final File file) {
         boolean ret = super.isItemVisible(file);
         if (ret && !isDir(file) && (mode == MODE_FILE || mode == MODE_FILE_AND_DIR)) {
-            ret = EXTENSION.equalsIgnoreCase(getExtension(file));
+            String ext = getExtension(file);
+            return ext != null && EXTENSION.equalsIgnoreCase(ext);
         }
         return ret;
     }
